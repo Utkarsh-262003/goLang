@@ -31,7 +31,7 @@ func main() {
     case "Enterprise":
         fmt.Println("mmm Yummy")
     default:
-        fmt.Println("Pay up nigga")
+        fmt.Println("Pay up blud")
     }
 
 }
